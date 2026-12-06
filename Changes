@@ -1,5 +1,7 @@
 {{$NEXT}}
 
+ - Requires WWW::Crawl4AI 0.008.
+
 0.002     2026-11-24 19:20:44Z
 
  - Async requests no longer follow redirects (max_redirects => 0), matching
