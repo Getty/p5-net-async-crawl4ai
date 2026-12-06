@@ -1,5 +1,6 @@
 {{$NEXT}}
 
+ - Requires parent, which the modules use; perl ships it from 5.10.1 on.
  - Requires WWW::Crawl4AI 0.008.
 
 0.002     2026-11-24 19:20:44Z

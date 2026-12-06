@@ -1,6 +1,7 @@
 requires 'Future', '0.50';
 requires 'IO::Async', '0.802';
 requires 'Net::Async::HTTP', '0.49';
+requires 'parent';
 requires 'URI';
 requires 'WWW::Crawl4AI', '0.008';
 
